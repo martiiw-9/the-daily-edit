@@ -5,22 +5,22 @@
  "secciones": {
   "moda": [
    {
-    "titular": "Amelia Gray y Nicolai Marciano comprometidos",
-    "resumen": "La hija de Lisa Rinna y Harry Hamlin se casará con el heredero del imperio empresarial de GUESS.",
+    "titular": "Compromiso de Amelia Gray y Nicolai Marciano",
+    "resumen": "Amelia Gray, hija de Lisa Rinna y Harry Hamlin, se casará con el heredero del imperio GUESS, Nicolai Marciano.",
     "tipo": "Noticia",
     "medio": "Vogue España",
     "enlace": "https://www.vogue.es/articulos/amelia-gray-nicolai-marciano-compromiso-anillo-boda"
    },
    {
-    "titular": "Cócteles sin alcohol para Nochevieja",
-    "resumen": "Ideas de mocktails y aperitivos vegetarianos inspirados en la cocina de un hotel de Miami para celebrar la fiesta.",
+    "titular": "Mocktails y aperitivos vegetarianos festivos",
+    "resumen": "Ideas de cócteles sin alcohol con frutas y cítricos acompañados de aperitivos vegetarianos inspirados en la cocina del Four Seasons Hotel Miami.",
     "tipo": "Tendencia",
     "medio": "ELLE España",
     "enlace": "https://www.elle.com/es/gourmet/recetas-cocina/a74776554/cocteles-sin-alcohol-nochevieja-aperitivos-saludables/"
    },
    {
     "titular": "Los piercings como joyas de lujo",
-    "resumen": "Las composiciones personalizadas en las orejas se convierten en la nueva tendencia de distinción para mayores de 45 años.",
+    "resumen": "Las composiciones de orejas se convierten en la nueva tendencia de lujo y belleza para llevar más allá de los 45 años.",
     "tipo": "Tendencia",
     "medio": "ELLE España",
     "enlace": "https://www.elle.com/es/belleza/cara-cuerpo/a74782611/tendencia-composicion-piercings-joyas-lujo-en-cada-oreja/"
@@ -28,117 +28,117 @@
   ],
   "belleza": [
    {
-    "titular": "Ocho protectores solares para el melasma",
-    "resumen": "Selección de cremas para evitar los daños de los rayos ultravioleta y mantener una complexión uniforme.",
-    "tipo": "Noticia",
+    "titular": "Protectores solares para el melasma",
+    "resumen": "Una selección de ocho protectores solares recomendados para prevenir los daños de los rayos UV y los brotes de melasma.",
+    "tipo": "Tendencia",
     "medio": "Allure",
     "enlace": "https://www.allure.com/story/sunscreens-for-melasma"
    },
    {
-    "titular": "Cómo aplicar maquillaje con soriasis",
-    "resumen": "Expertos explican métodos para lograr la mejor cobertura cutánea sin provocar irritaciones adicionales.",
+    "titular": "Consejos para maquillar pieles con psoriasis",
+    "resumen": "Expertos explican cómo lograr una cobertura adecuada en la piel con psoriasis sin causar irritación adicional.",
     "tipo": "Noticia",
     "medio": "Allure",
     "enlace": "https://www.allure.com/story/psoriasis-makeup-tips"
    },
    {
     "titular": "Sérums para el crecimiento de cejas",
-    "resumen": "Fórmulas nutritivas diseñadas para dar mayor grosor y salud a las zonas con pelo escaso.",
-    "tipo": "Noticia",
+    "resumen": "Opciones de fórmulas nutritivas diseñadas para dar mayor atención y densidad a las zonas con cejas pobladas escasamente.",
+    "tipo": "Tendencia",
     "medio": "Allure",
     "enlace": "https://www.allure.com/story/best-eyebrow-growth-serums"
    }
   ],
   "cotilleo": [
    {
+    "titular": "Ana Mena habla de su ruptura",
+    "resumen": "La cantante malagueña confiesa en una emotiva carta las dificultades emocionales vividas tras su separación de Óscar Casas.",
+    "tipo": "Noticia",
+    "medio": "¡HOLA!",
+    "enlace": "https://www.hola.com/actualidad/20261231943816/ana-mena-entre-lagrimas-al-hablar-de-su-ruptura-con-oscar-casas/"
+   },
+   {
     "titular": "El restaurante navideño del rey Felipe",
-    "resumen": "El monarca eligió un histórico local madrileño para su comida de Navidad con amigos.",
+    "resumen": "El monarca eligió el histórico local madrileño El Pimiento Verde Commodore para celebrar su tradicional comida navideña con amigos.",
     "tipo": "Noticia",
     "medio": "¡HOLA!",
     "enlace": "https://www.hola.com/cocina/noticias/20261231943671/rey-felipe-restaurante-pimiento-verde-commodore-madrid/"
    },
    {
-    "titular": "Rafael de Julia contra la anorexia",
-    "resumen": "El torero repasa los momentos más duros de su recuperación tras sufrir un trastorno grave de conducta alimentaria.",
+    "titular": "La lucha contra la anorexia de Rafael de Julia",
+    "resumen": "El torero repasa los momentos más duros de su recuperación tras sufrir un trastorno grave de la conducta alimentaria.",
     "tipo": "Noticia",
     "medio": "¡HOLA!",
     "enlace": "https://www.hola.com/actualidad/20261231943810/rafael-de-julia-habla-de-su-lucha-contra-la-anorexia/"
-   },
-   {
-    "titular": "El regreso de La Oreja de Van Gogh",
-    "resumen": "El grupo musical cierra el año con un concierto en Madrid tras superar diversos obstáculos y polémicas.",
-    "tipo": "Noticia",
-    "medio": "¡HOLA!",
-    "enlace": "https://www.hola.com/actualidad/20261231943427/la-oreja-de-van-gogh-2026-regreso-amaia-montero/"
    }
   ],
   "internet": [
    {
-    "titular": "Cine de ciencia ficción para fin de año",
-    "resumen": "Repaso a películas del género que utilizan la Navidad y el futuro como un ancla emocional.",
-    "tipo": "Noticia",
-    "medio": "Hipertextual",
-    "enlace": "https://hipertextual.com/cine-television/las-mejores-peliculas-de-ciencia-ficcion-que-celebran-el-fin-de-ano-si-existen/"
-   },
-   {
-    "titular": "Fallo grave en portátiles Asus",
-    "resumen": "Más de doscientos ordenadores sufren una vulnerabilidad en los drivers del touchpad que la empresa no corregirá.",
+    "titular": "Grave fallo de seguridad en portátiles Asus",
+    "resumen": "Asus detecta un error grave en los drivers del touchpad que afecta a más de 200 modelos y no recibirá parches.",
     "tipo": "Noticia",
     "medio": "Hipertextual",
     "enlace": "https://hipertextual.com/hardware/vulnerabilidad-touchpad-portatiles-asus/"
    },
    {
-    "titular": "El meme de Dr. Doom y el helado",
-    "resumen": "Los fanáticos de Marvel viralizan un meme sobre el deseo del villano de comerse un banana split.",
-    "tipo": "Tendencia",
+    "titular": "Marvel prepara un mapa del canon del UCM",
+    "resumen": "Marvel Studios desarrolla un mapa oficial para ordenar su amplísima cronología de películas y series ante la gran expansión.",
+    "tipo": "Noticia",
+    "medio": "Hipertextual",
+    "enlace": "https://hipertextual.com/cine-television/kevin-feige-marvel-mapa-del-canon-ucm/"
+   },
+   {
+    "titular": "Bulo sobre la nota de Walt Disney",
+    "resumen": "Continúan difundiéndose en internet falsos rumores sobre una supuesta nota póstuma dejada por Walt Disney sobre Goofy.",
+    "tipo": "Rumor",
     "medio": "Know Your Meme",
-    "enlace": "https://knowyourmeme.com/editorials/guides/what-is-the-doom-demands-a-banana-split-meme-the-context-of-the-viral-avengers-doomsday-memes-explained"
+    "enlace": "https://knowyourmeme.com/memes/walt-disney-kill-goofy-note"
    }
   ],
   "tech": [
    {
-    "titular": "Aparece el código fuente de Windows 3.1",
-    "resumen": "Encuentran el software de Microsoft de 1992 escondido dentro de un antiguo disco compacto de IBM.",
-    "tipo": "Noticia",
-    "medio": "Xataka",
-    "enlace": "https://www.xataka.com/aplicaciones/codigo-windows-3-1-aparece-internet-34-anos-despues-estaba-escondido-disco-ibm"
-   },
-   {
-    "titular": "Polémica por el entrenamiento de Grok",
-    "resumen": "SpaceX utilizó los modelos de Anthropic para entrenar su inteligencia artificial hasta que se descubrió la práctica.",
+    "titular": "SpaceX usó modelos de Anthropic",
+    "resumen": "Ingenieros de SpaceX utilizaron respuestas de Claude para entrenar a Grok durante más de un año sin autorización externa.",
     "tipo": "Noticia",
     "medio": "Xataka",
     "enlace": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo"
    },
    {
     "titular": "Alianza para salvar al desmán ibérico",
-    "resumen": "España, Francia, Portugal y Andorra se unen destinando millones de euros para frenar la desaparición del animal.",
+    "resumen": "España, Francia, Portugal y Andorra se unen con un presupuesto millonario hasta 2032 para evitar la desaparición del mamífero.",
     "tipo": "Noticia",
     "medio": "Xataka",
     "enlace": "https://www.xataka.com/ecologia-y-naturaleza/espana-se-alia-francia-portugal-andorra-para-salvar-al-desman-iberico-gran-caida-su-poblacion"
+   },
+   {
+    "titular": "Retirada de duendes Jysk por amianto",
+    "resumen": "La cadena danesa JYSK ordena devolver los duendes decorativos Larvikit tras detectarse la presencia de amianto blanco en su interior.",
+    "tipo": "Noticia",
+    "medio": "Genbeta",
+    "enlace": "https://www.genbeta.com/actualidad/jysk-ordena-retirada-sus-duendes-decorativos-larvikit-riesgo-exposicion-detectar-amianto-blanco-su-interior"
    }
   ],
   "mundo": [
    {
-    "titular": "Feijóo negocia con Vox y busca apoyos",
-    "resumen": "El líder del Partido Popular insiste en un gobierno de coalición mientras intenta sumar más apoyos políticos.",
-    "tipo": "Noticia",
-    "medio": "elDiario.es",
-    "enlace": "https://www.eldiario.es/politica/feijoo-aprovecha-fiestas-acelerar-negociacion-radar-vox-e-sumar-partido_1_13766784.html"
-   },
-   {
-    "titular": "El Supremo avala llamar denuncia falsa",
-    "resumen": "La sala rechaza una demanda contra un ministro por sus declaraciones sobre un bulo de cuentas bancarias.",
-    "tipo": "Noticia",
-    "medio": "elDiario.es",
-    "enlace": "https://www.eldiario.es/politica/supremo-avala-bolanos-llamase-denuncia-falsa-bulo-cuentas-gobierno-republica-dominicana_1_13767721.html"
-   },
-   {
     "titular": "Corea del Sur frena la adopción internacional",
-    "resumen": "El país asiático cierra las puertas a estas adopciones tras revelarse diversas irregularidades recientes.",
+    "resumen": "El país asiático cierra las puertas a las adopciones extranjeras tras revelarse diversas irregularidades ocurridas en los últimos años.",
     "tipo": "Noticia",
     "medio": "BBC Mundo",
     "enlace": "https://www.bbc.com/mundo/articles/cx4gg2l635zvo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "titular": "Desafío de Díaz-Canel tras ataque de EE.UU.",
+    "resumen": "El presidente cubano adopta una postura desafiante en la radio estatal después de que el ejército estadounidense atacara un astillero.",
+    "tipo": "Noticia",
+    "medio": "BBC Mundo",
+    "enlace": "https://www.bbc.com/mundo/articles/c6d99lxgevw9o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "titular": "Muere Diógenes, arquero del Santos",
+    "resumen": "El futbolista fallece a los 25 años en un accidente de lancha junto a su hijo de once meses y otros familiares.",
+    "tipo": "Noticia",
+    "medio": "BBC Mundo",
+    "enlace": "https://www.bbc.com/mundo/articles/cv0ll0w960wno?at_medium=RSS&at_campaign=rss"
    }
   ]
  }
