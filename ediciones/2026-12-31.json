@@ -5,140 +5,140 @@
  "secciones": {
   "moda": [
    {
-    "titular": "Compromiso de Amelia Gray y Nicolai Marciano",
-    "resumen": "Amelia Gray, hija de Lisa Rinna y Harry Hamlin, se casará con el heredero del imperio GUESS, Nicolai Marciano.",
+    "titular": "Amelia Gray y Nicolai Marciano se comprometen",
+    "resumen": "La hija de Lisa Rinna y Harry Hamlin contraerá matrimonio con el heredero del imperio empresarial de la marca GUESS.",
     "tipo": "Noticia",
     "medio": "Vogue España",
     "enlace": "https://www.vogue.es/articulos/amelia-gray-nicolai-marciano-compromiso-anillo-boda"
    },
    {
-    "titular": "Mocktails y aperitivos vegetarianos festivos",
-    "resumen": "Ideas de cócteles sin alcohol con frutas y cítricos acompañados de aperitivos vegetarianos inspirados en la cocina del Four Seasons Hotel Miami.",
-    "tipo": "Tendencia",
-    "medio": "ELLE España",
-    "enlace": "https://www.elle.com/es/gourmet/recetas-cocina/a74776554/cocteles-sin-alcohol-nochevieja-aperitivos-saludables/"
+    "titular": "Guía definitiva para elegir el mejor eyeliner",
+    "resumen": "Presentamos una selección de veinte delineadores en formato lápiz, líquido y waterproof para encontrar el producto ideal según cada necesidad.",
+    "tipo": "Noticia",
+    "medio": "Vogue España",
+    "enlace": "https://www.vogue.es/compras/galerias/mejor-eyeliner-delineador"
    },
    {
-    "titular": "Los piercings como joyas de lujo",
-    "resumen": "Las composiciones de orejas se convierten en la nueva tendencia de lujo y belleza para llevar más allá de los 45 años.",
-    "tipo": "Tendencia",
-    "medio": "ELLE España",
-    "enlace": "https://www.elle.com/es/belleza/cara-cuerpo/a74782611/tendencia-composicion-piercings-joyas-lujo-en-cada-oreja/"
+    "titular": "Consejos expertos para gestionar la ira familiar",
+    "resumen": "Especialistas analizan el origen de la rabia en el contexto actual de ragebaiting y enseñan a escuchar este sentimiento sin violencia.",
+    "tipo": "Noticia",
+    "medio": "Vogue España",
+    "enlace": "https://www.vogue.es/articulos/gestionar-la-ira-evitar-discusiones-familiares"
    }
   ],
   "belleza": [
    {
-    "titular": "Protectores solares para el melasma",
-    "resumen": "Una selección de ocho protectores solares recomendados para prevenir los daños de los rayos UV y los brotes de melasma.",
-    "tipo": "Tendencia",
-    "medio": "Allure",
-    "enlace": "https://www.allure.com/story/sunscreens-for-melasma"
-   },
-   {
-    "titular": "Consejos para maquillar pieles con psoriasis",
-    "resumen": "Expertos explican cómo lograr una cobertura adecuada en la piel con psoriasis sin causar irritación adicional.",
+    "titular": "Reseña de la caja de belleza",
+    "resumen": "Editores prueban los productos aprobados de marcas como tarte y Haus Labs incluidos en la caja de belleza de enero.",
     "tipo": "Noticia",
     "medio": "Allure",
-    "enlace": "https://www.allure.com/story/psoriasis-makeup-tips"
+    "enlace": "https://www.allure.com/story/january-allure-beauty-box-27"
    },
    {
-    "titular": "Sérums para el crecimiento de cejas",
-    "resumen": "Opciones de fórmulas nutritivas diseñadas para dar mayor atención y densidad a las zonas con cejas pobladas escasamente.",
-    "tipo": "Tendencia",
+    "titular": "Diez varitas para alisar el cabello",
+    "resumen": "Diez opciones de tamaño compacto para llevar en el bolsillo y eliminar el encrespamiento o los cabellos sueltos en cualquier momento.",
+    "tipo": "Noticia",
     "medio": "Allure",
-    "enlace": "https://www.allure.com/story/best-eyebrow-growth-serums"
+    "enlace": "https://www.allure.com/story/best-hair-wax-stick"
+   },
+   {
+    "titular": "Ocho protectores solares para el melasma",
+    "resumen": "Ocho cremas solares diseñadas para proteger la piel frente a los daños ultravioleta y prevenir la aparición de brotes de melasma.",
+    "tipo": "Noticia",
+    "medio": "Allure",
+    "enlace": "https://www.allure.com/story/sunscreens-for-melasma"
    }
   ],
   "cotilleo": [
    {
-    "titular": "Ana Mena habla de su ruptura",
-    "resumen": "La cantante malagueña confiesa en una emotiva carta las dificultades emocionales vividas tras su separación de Óscar Casas.",
+    "titular": "Armonia navideña entre Arnold Schwarzenegger y Maria Shriver",
+    "resumen": "La expareja mantiene una relación cordial y coincide en celebraciones familiares junto a sus hijos cinco años después de su divorcio.",
     "tipo": "Noticia",
     "medio": "¡HOLA!",
-    "enlace": "https://www.hola.com/actualidad/20261231943816/ana-mena-entre-lagrimas-al-hablar-de-su-ruptura-con-oscar-casas/"
+    "enlace": "https://www.hola.com/actualidad/20261231943871/tormentoso-divorcio-a-la-armonia-familiar-celebrado-navidad-arnold-schwarzenegger-maria-shriver/"
    },
    {
-    "titular": "El restaurante navideño del rey Felipe",
-    "resumen": "El monarca eligió el histórico local madrileño El Pimiento Verde Commodore para celebrar su tradicional comida navideña con amigos.",
+    "titular": "Eugenia Osborne reflexiona sobre sus miedos",
+    "resumen": "La hija de Bertín comparte en redes sociales los cuatro temores que marcaron su año con el propósito de superarlos próximamente.",
     "tipo": "Noticia",
     "medio": "¡HOLA!",
-    "enlace": "https://www.hola.com/cocina/noticias/20261231943671/rey-felipe-restaurante-pimiento-verde-commodore-madrid/"
+    "enlace": "https://www.hola.com/actualidad/20261231943861/eugenia-osborne-reflexion-miedos-2026/"
    },
    {
-    "titular": "La lucha contra la anorexia de Rafael de Julia",
-    "resumen": "El torero repasa los momentos más duros de su recuperación tras sufrir un trastorno grave de la conducta alimentaria.",
+    "titular": "Rania de Jordania celebra el año con sus nietas",
+    "resumen": "La reina comparte una tierna felicitación de Año Nuevo protagonizada principalmente por sus dos nietas mayores, las princesas Iman y Amina.",
     "tipo": "Noticia",
     "medio": "¡HOLA!",
-    "enlace": "https://www.hola.com/actualidad/20261231943810/rafael-de-julia-habla-de-su-lucha-contra-la-anorexia/"
+    "enlace": "https://www.hola.com/realeza/casa_jordana/20261231943858/rania-de-jordania-felicitacion-anio-nuevo-nietas/"
    }
   ],
   "internet": [
    {
-    "titular": "Grave fallo de seguridad en portátiles Asus",
-    "resumen": "Asus detecta un error grave en los drivers del touchpad que afecta a más de 200 modelos y no recibirá parches.",
-    "tipo": "Noticia",
-    "medio": "Hipertextual",
-    "enlace": "https://hipertextual.com/hardware/vulnerabilidad-touchpad-portatiles-asus/"
+    "titular": "El auge del sector tecnológico en el cine",
+    "resumen": "El año ha destacado por la fuerte presencia de historias sobre grandes empresas tecnológicas reflejadas en numerosas producciones cinematográficas.",
+    "tipo": "Tendencia",
+    "medio": "Dazed",
+    "enlace": "https://www.dazeddigital.com/film-tv/article/71590/1/tech-bro-cinema-film-tv-technocrat-social-reckoning-nathan-fielder-artificial?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=how-hollywood-mythologised-the-tech-bro"
    },
    {
-    "titular": "Marvel prepara un mapa del canon del UCM",
-    "resumen": "Marvel Studios desarrolla un mapa oficial para ordenar su amplísima cronología de películas y series ante la gran expansión.",
-    "tipo": "Noticia",
-    "medio": "Hipertextual",
-    "enlace": "https://hipertextual.com/cine-television/kevin-feige-marvel-mapa-del-canon-ucm/"
+    "titular": "Las galerías de arte como nuevas discotecas",
+    "resumen": "Las sesiones nocturnas organizadas en museos y galerías de arte se han convertido en la alternativa de ocio para suplir la falta de vida nocturna.",
+    "tipo": "Tendencia",
+    "medio": "Dazed",
+    "enlace": "https://www.dazeddigital.com/music/article/71577/1/nights-at-the-museum-how-galleries-became-the-new-nightclubs-tate-v-and-a?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=nights-at-the-museum-when-did-galleries-become-the-new-clubs"
    },
    {
-    "titular": "Bulo sobre la nota de Walt Disney",
-    "resumen": "Continúan difundiéndose en internet falsos rumores sobre una supuesta nota póstuma dejada por Walt Disney sobre Goofy.",
-    "tipo": "Rumor",
-    "medio": "Know Your Meme",
-    "enlace": "https://knowyourmeme.com/memes/walt-disney-kill-goofy-note"
+    "titular": "La película Coward en la cartelera",
+    "resumen": "El nuevo largometraje de Lukas Dhont relata la historia de dos soldados belgas durante la Primera Guerra Mundial que se enamoran.",
+    "tipo": "Noticia",
+    "medio": "Dazed",
+    "enlace": "https://www.dazeddigital.com/film-tv/article/71550/1/coward-queer-soldiers-of-world-war-i-lukas-dhont-interview-film-2027?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=why-coward-should-be-your-first-watch-of-2027"
    }
   ],
   "tech": [
    {
-    "titular": "SpaceX usó modelos de Anthropic",
-    "resumen": "Ingenieros de SpaceX utilizaron respuestas de Claude para entrenar a Grok durante más de un año sin autorización externa.",
+    "titular": "Análisis del accesorio de lectura XTEINK X4",
+    "resumen": "Prueba y análisis de un dispositivo diseñado específicamente para facilitar la lectura digital acoplado directamente al teléfono móvil.",
     "tipo": "Noticia",
     "medio": "Xataka",
-    "enlace": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo"
+    "enlace": "https://www.xataka.com/analisis/xteink-x4-classic-analisis-caracteristicas-precio-especificaciones"
    },
    {
-    "titular": "Alianza para salvar al desmán ibérico",
-    "resumen": "España, Francia, Portugal y Andorra se unen con un presupuesto millonario hasta 2032 para evitar la desaparición del mamífero.",
+    "titular": "GMV continuará vigilando la basura espacial",
+    "resumen": "La empresa se encargará de seguir controlando los objetos y restos en órbita desde Torrejón al ser la única candidata presentada al concurso.",
     "tipo": "Noticia",
     "medio": "Xataka",
-    "enlace": "https://www.xataka.com/ecologia-y-naturaleza/espana-se-alia-francia-portugal-andorra-para-salvar-al-desman-iberico-gran-caida-su-poblacion"
+    "enlace": "https://www.xataka.com/espacio/gmv-seguira-vigilando-basura-espacial-torrejon-nadie-se-ha-presentado-al-concurso"
    },
    {
-    "titular": "Retirada de duendes Jysk por amianto",
-    "resumen": "La cadena danesa JYSK ordena devolver los duendes decorativos Larvikit tras detectarse la presencia de amianto blanco en su interior.",
-    "tipo": "Noticia",
-    "medio": "Genbeta",
-    "enlace": "https://www.genbeta.com/actualidad/jysk-ordena-retirada-sus-duendes-decorativos-larvikit-riesgo-exposicion-detectar-amianto-blanco-su-interior"
+    "titular": "Predicciones de Mustafa Suleyman sobre la inteligencia artificial",
+    "resumen": "El máximo responsable de Microsoft AI expone quince reflexiones que mezclan el entusiasmo y la alarma ante los avances tecnológicos.",
+    "tipo": "Opinión",
+    "medio": "Xataka",
+    "enlace": "https://www.xataka.com/robotica-e-ia/mustafa-suleyman-ceo-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-llegada-inteligencia-alienigena"
    }
   ],
   "mundo": [
    {
-    "titular": "Corea del Sur frena la adopción internacional",
-    "resumen": "El país asiático cierra las puertas a las adopciones extranjeras tras revelarse diversas irregularidades ocurridas en los últimos años.",
+    "titular": "El PSOE acudirá a la ronda de Feijóo",
+    "resumen": "Los socialistas asistirán a la convocatoria del candidato a la investidura mientras otros partidos como el BNG rechazan el encuentro.",
     "tipo": "Noticia",
-    "medio": "BBC Mundo",
-    "enlace": "https://www.bbc.com/mundo/articles/cx4gg2l635zvo?at_medium=RSS&at_campaign=rss"
+    "medio": "elDiario.es",
+    "enlace": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html"
    },
    {
-    "titular": "Desafío de Díaz-Canel tras ataque de EE.UU.",
-    "resumen": "El presidente cubano adopta una postura desafiante en la radio estatal después de que el ejército estadounidense atacara un astillero.",
+    "titular": "El PSOE debatirá su calendario orgánico",
+    "resumen": "Armengol reunirá a los líderes territoriales para definir el proceso sucesorio en un comité federal previsto para antes del veintitrés de enero.",
     "tipo": "Noticia",
-    "medio": "BBC Mundo",
-    "enlace": "https://www.bbc.com/mundo/articles/c6d99lxgevw9o?at_medium=RSS&at_campaign=rss"
+    "medio": "elDiario.es",
+    "enlace": "https://www.eldiario.es/politica/armengol-citara-lideres-territoriales-psoe-cerrar-calendario-organico-feijoo-sea-presidente_1_13766679.html"
    },
    {
-    "titular": "Muere Diógenes, arquero del Santos",
-    "resumen": "El futbolista fallece a los 25 años en un accidente de lancha junto a su hijo de once meses y otros familiares.",
+    "titular": "El Supremo avala las palabras de Bolaños",
+    "resumen": "El tribunal rechaza la demanda contra el ministro por calificar como bulo la información sobre cuentas del Gobierno en la República Dominicana.",
     "tipo": "Noticia",
-    "medio": "BBC Mundo",
-    "enlace": "https://www.bbc.com/mundo/articles/cv0ll0w960wno?at_medium=RSS&at_campaign=rss"
+    "medio": "elDiario.es",
+    "enlace": "https://www.eldiario.es/politica/supremo-avala-bolanos-llamase-denuncia-falsa-bulo-cuentas-gobierno-republica-dominicana_1_13767721.html"
    }
   ]
  }
