@@ -1,0 +1,145 @@
+{
+ "fecha": "2026-12-31",
+ "numero": 1,
+ "fecha_larga": "jueves 31 de diciembre de 2026",
+ "secciones": {
+  "moda": [
+   {
+    "titular": "Amelia Gray y Nicolai Marciano comprometidos",
+    "resumen": "La hija de Lisa Rinna y Harry Hamlin se casará con el heredero del imperio empresarial de GUESS.",
+    "tipo": "Noticia",
+    "medio": "Vogue España",
+    "enlace": "https://www.vogue.es/articulos/amelia-gray-nicolai-marciano-compromiso-anillo-boda"
+   },
+   {
+    "titular": "Cócteles sin alcohol para Nochevieja",
+    "resumen": "Ideas de mocktails y aperitivos vegetarianos inspirados en la cocina de un hotel de Miami para celebrar la fiesta.",
+    "tipo": "Tendencia",
+    "medio": "ELLE España",
+    "enlace": "https://www.elle.com/es/gourmet/recetas-cocina/a74776554/cocteles-sin-alcohol-nochevieja-aperitivos-saludables/"
+   },
+   {
+    "titular": "Los piercings como joyas de lujo",
+    "resumen": "Las composiciones personalizadas en las orejas se convierten en la nueva tendencia de distinción para mayores de 45 años.",
+    "tipo": "Tendencia",
+    "medio": "ELLE España",
+    "enlace": "https://www.elle.com/es/belleza/cara-cuerpo/a74782611/tendencia-composicion-piercings-joyas-lujo-en-cada-oreja/"
+   }
+  ],
+  "belleza": [
+   {
+    "titular": "Ocho protectores solares para el melasma",
+    "resumen": "Selección de cremas para evitar los daños de los rayos ultravioleta y mantener una complexión uniforme.",
+    "tipo": "Noticia",
+    "medio": "Allure",
+    "enlace": "https://www.allure.com/story/sunscreens-for-melasma"
+   },
+   {
+    "titular": "Cómo aplicar maquillaje con soriasis",
+    "resumen": "Expertos explican métodos para lograr la mejor cobertura cutánea sin provocar irritaciones adicionales.",
+    "tipo": "Noticia",
+    "medio": "Allure",
+    "enlace": "https://www.allure.com/story/psoriasis-makeup-tips"
+   },
+   {
+    "titular": "Sérums para el crecimiento de cejas",
+    "resumen": "Fórmulas nutritivas diseñadas para dar mayor grosor y salud a las zonas con pelo escaso.",
+    "tipo": "Noticia",
+    "medio": "Allure",
+    "enlace": "https://www.allure.com/story/best-eyebrow-growth-serums"
+   }
+  ],
+  "cotilleo": [
+   {
+    "titular": "El restaurante navideño del rey Felipe",
+    "resumen": "El monarca eligió un histórico local madrileño para su comida de Navidad con amigos.",
+    "tipo": "Noticia",
+    "medio": "¡HOLA!",
+    "enlace": "https://www.hola.com/cocina/noticias/20261231943671/rey-felipe-restaurante-pimiento-verde-commodore-madrid/"
+   },
+   {
+    "titular": "Rafael de Julia contra la anorexia",
+    "resumen": "El torero repasa los momentos más duros de su recuperación tras sufrir un trastorno grave de conducta alimentaria.",
+    "tipo": "Noticia",
+    "medio": "¡HOLA!",
+    "enlace": "https://www.hola.com/actualidad/20261231943810/rafael-de-julia-habla-de-su-lucha-contra-la-anorexia/"
+   },
+   {
+    "titular": "El regreso de La Oreja de Van Gogh",
+    "resumen": "El grupo musical cierra el año con un concierto en Madrid tras superar diversos obstáculos y polémicas.",
+    "tipo": "Noticia",
+    "medio": "¡HOLA!",
+    "enlace": "https://www.hola.com/actualidad/20261231943427/la-oreja-de-van-gogh-2026-regreso-amaia-montero/"
+   }
+  ],
+  "internet": [
+   {
+    "titular": "Cine de ciencia ficción para fin de año",
+    "resumen": "Repaso a películas del género que utilizan la Navidad y el futuro como un ancla emocional.",
+    "tipo": "Noticia",
+    "medio": "Hipertextual",
+    "enlace": "https://hipertextual.com/cine-television/las-mejores-peliculas-de-ciencia-ficcion-que-celebran-el-fin-de-ano-si-existen/"
+   },
+   {
+    "titular": "Fallo grave en portátiles Asus",
+    "resumen": "Más de doscientos ordenadores sufren una vulnerabilidad en los drivers del touchpad que la empresa no corregirá.",
+    "tipo": "Noticia",
+    "medio": "Hipertextual",
+    "enlace": "https://hipertextual.com/hardware/vulnerabilidad-touchpad-portatiles-asus/"
+   },
+   {
+    "titular": "El meme de Dr. Doom y el helado",
+    "resumen": "Los fanáticos de Marvel viralizan un meme sobre el deseo del villano de comerse un banana split.",
+    "tipo": "Tendencia",
+    "medio": "Know Your Meme",
+    "enlace": "https://knowyourmeme.com/editorials/guides/what-is-the-doom-demands-a-banana-split-meme-the-context-of-the-viral-avengers-doomsday-memes-explained"
+   }
+  ],
+  "tech": [
+   {
+    "titular": "Aparece el código fuente de Windows 3.1",
+    "resumen": "Encuentran el software de Microsoft de 1992 escondido dentro de un antiguo disco compacto de IBM.",
+    "tipo": "Noticia",
+    "medio": "Xataka",
+    "enlace": "https://www.xataka.com/aplicaciones/codigo-windows-3-1-aparece-internet-34-anos-despues-estaba-escondido-disco-ibm"
+   },
+   {
+    "titular": "Polémica por el entrenamiento de Grok",
+    "resumen": "SpaceX utilizó los modelos de Anthropic para entrenar su inteligencia artificial hasta que se descubrió la práctica.",
+    "tipo": "Noticia",
+    "medio": "Xataka",
+    "enlace": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo"
+   },
+   {
+    "titular": "Alianza para salvar al desmán ibérico",
+    "resumen": "España, Francia, Portugal y Andorra se unen destinando millones de euros para frenar la desaparición del animal.",
+    "tipo": "Noticia",
+    "medio": "Xataka",
+    "enlace": "https://www.xataka.com/ecologia-y-naturaleza/espana-se-alia-francia-portugal-andorra-para-salvar-al-desman-iberico-gran-caida-su-poblacion"
+   }
+  ],
+  "mundo": [
+   {
+    "titular": "Feijóo negocia con Vox y busca apoyos",
+    "resumen": "El líder del Partido Popular insiste en un gobierno de coalición mientras intenta sumar más apoyos políticos.",
+    "tipo": "Noticia",
+    "medio": "elDiario.es",
+    "enlace": "https://www.eldiario.es/politica/feijoo-aprovecha-fiestas-acelerar-negociacion-radar-vox-e-sumar-partido_1_13766784.html"
+   },
+   {
+    "titular": "El Supremo avala llamar denuncia falsa",
+    "resumen": "La sala rechaza una demanda contra un ministro por sus declaraciones sobre un bulo de cuentas bancarias.",
+    "tipo": "Noticia",
+    "medio": "elDiario.es",
+    "enlace": "https://www.eldiario.es/politica/supremo-avala-bolanos-llamase-denuncia-falsa-bulo-cuentas-gobierno-republica-dominicana_1_13767721.html"
+   },
+   {
+    "titular": "Corea del Sur frena la adopción internacional",
+    "resumen": "El país asiático cierra las puertas a estas adopciones tras revelarse diversas irregularidades recientes.",
+    "tipo": "Noticia",
+    "medio": "BBC Mundo",
+    "enlace": "https://www.bbc.com/mundo/articles/cx4gg2l635zvo?at_medium=RSS&at_campaign=rss"
+   }
+  ]
+ }
+}
