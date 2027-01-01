@@ -1,0 +1,145 @@
+{
+ "fecha": "2027-01-01",
+ "numero": 2,
+ "fecha_larga": "viernes 1 de enero de 2027",
+ "secciones": {
+  "moda": [
+   {
+    "titular": "El color en la moda actual como activismo",
+    "resumen": "La nueva colección de Outsiders Division presentada en Barcelona introduce a la marca en una etapa adolescente y menos adulta, reflejando el uso escaso del color hoy en día.",
+    "tipo": "Noticia",
+    "medio": "Vogue España",
+    "enlace": "https://www.vogue.es/articulos/outsiders-division-entrevista-080-barcelona"
+   },
+   {
+    "titular": "El primer vestido lumínico de Cristina Pedroche",
+    "resumen": "Josie detalla cómo se creó el innovador vestido brillante y lumínico que lució Cristina Pedroche en las Campanadas, siendo el primero de este tipo en la televisión de España.",
+    "tipo": "Noticia",
+    "medio": "Vogue España",
+    "enlace": "https://www.vogue.es/articulos/cristina-pedroche-campanadas-2026-2027"
+   },
+   {
+    "titular": "Reflexiones sobre la recién estrenada maternidad",
+    "resumen": "En una columna escrita antes de que su pareja diera a luz, Elvira Sastre reflexiona sobre la maternidad y el comienzo de una nueva etapa llena de preocupaciones y triunfos.",
+    "tipo": "Opinión",
+    "medio": "ELLE España",
+    "enlace": "https://www.elle.com/es/living/ocio-cultura/a74782429/elvira-sastre-columna-elle-nuevos-comienzos/"
+   }
+  ],
+  "belleza": [
+   {
+    "titular": "Novedades de belleza para el nuevo año",
+    "resumen": "Un análisis de los editores de Allure sobre los productos aprobados de marcas como tarte y Haus Labs incluidos en la caja de belleza de enero.",
+    "tipo": "Noticia",
+    "medio": "Allure",
+    "enlace": "https://www.allure.com/story/january-allure-beauty-box-27"
+   },
+   {
+    "titular": "Varitas anti-encrespamiento para un cabello liso",
+    "resumen": "Diez opciones de varitas compactas ideales para llevar en el bolsillo y alisar el pelo en cualquier momento.",
+    "tipo": "Tendencia",
+    "medio": "Allure",
+    "enlace": "https://www.allure.com/story/best-hair-wax-stick"
+   },
+   {
+    "titular": "Protector solar para pieles con melasma",
+    "resumen": "Una selección de protectores solares diseñados para prevenir el daño de los rayos ultravioleta y evitar brotes de melasma.",
+    "tipo": "Tendencia",
+    "medio": "Allure",
+    "enlace": "https://www.allure.com/story/sunscreens-for-melasma"
+   }
+  ],
+  "cotilleo": [
+   {
+    "titular": "El nuevo recibidor de Arantxa del Sol",
+    "resumen": "La presentadora muestra su nuevo rincón en su finca de Córdoba, caracterizado por una pared granate, madera oscura y una gran consola con recuerdos familiares.",
+    "tipo": "Noticia",
+    "medio": "¡HOLA!",
+    "enlace": "https://www.hola.com/decoracion/20270101943639/nuevo-recibidor-arantxa-del-sol-finca-cordoba/"
+   },
+   {
+    "titular": "Ana de Armas comparte fotos románticas",
+    "resumen": "La actriz hispano-cubana rompe su discreción habitual para publicar imágenes junto a su novio Beto Montenegro tras consolidar su relación.",
+    "tipo": "Noticia",
+    "medio": "¡HOLA!",
+    "enlace": "https://www.hola.com/actualidad/20270101943943/ana-armas-discrecion-comparte-fotos-romanticas-novio-beto-montenegro/"
+   },
+   {
+    "titular": "La difícil situación familiar del actor José Luis Gil",
+    "resumen": "Irene Gil reflexiona sobre la complejidad de ser cuidadora frente a la enfermedad que padece su padre, conocido por su trayectoria televisiva.",
+    "tipo": "Noticia",
+    "medio": "¡HOLA!",
+    "enlace": "https://www.hola.com/actualidad/20270101943941/jose-luis-gil-complicada-situacion/"
+   }
+  ],
+  "internet": [
+   {
+    "titular": "Danny Boyle retrata el periodismo de clickbait",
+    "resumen": "El director estrena su nueva película, un filme particular que aborda de manera crítica el periodismo digital actual.",
+    "tipo": "Noticia",
+    "medio": "Hipertextual",
+    "enlace": "https://hipertextual.com/cine-television/ink-el-escandalo-es-noticia-critica/"
+   },
+   {
+    "titular": "Fallo de seguridad grave en portátiles Asus",
+    "resumen": "Asus detecta un error en los drivers del touchpad que afecta a más de 200 modelos y no recibirá parches, recomendando el cambio de equipo.",
+    "tipo": "Noticia",
+    "medio": "Hipertextual",
+    "enlace": "https://hipertextual.com/hardware/vulnerabilidad-touchpad-portatiles-asus/"
+   },
+   {
+    "titular": "Descubren vulnerabilidad en el Super Mario Bros.",
+    "resumen": "Un ingeniero de software halla un error de ejecución de código arbitrario en el clásico juego de NES al pulsar una combinación de botones.",
+    "tipo": "Noticia",
+    "medio": "Know Your Meme",
+    "enlace": "https://knowyourmeme.com/memes/super-mario-bros-ace-vulnerability-mikola-exploit"
+   }
+  ],
+  "tech": [
+   {
+    "titular": "El coleccionista vallisoletano de llaveros",
+    "resumen": "Un hombre de 74 años acumula más de 4.000 ejemplares de llaveros rescatados de la calle y la basura, aunque en su día a día usa un aro simple.",
+    "tipo": "Noticia",
+    "medio": "Xataka",
+    "enlace": "https://www.xataka.com/magnet/llaman-rey-llaveros-valladolid-74-anos-tiene-4-000-ejemplares-muchos-rescatados-calles-basura"
+   },
+   {
+    "titular": "La electricidad en Europa alcanza precios altos",
+    "resumen": "El precio de la electricidad en Europa cierra el año en sus niveles más elevados desde 2022 debido al encarecimiento del gas y el clima.",
+    "tipo": "Noticia",
+    "medio": "Xataka",
+    "enlace": "https://www.xataka.com/energia/electricidad-europa-cierra-2026-su-nivel-caro-crisis-energetica"
+   },
+   {
+    "titular": "OpenAI resuelve el problema matemático de Beal",
+    "resumen": "La empresa afirma que uno de sus modelos de inteligencia artificial ha encontrado la solución a un problema matemático premiado con un millón de dólares.",
+    "tipo": "Noticia",
+    "medio": "Genbeta",
+    "enlace": "https://www.genbeta.com/ciencia-1/openai-dice-haber-demostrado-conjetura-beal-otro-problema-matematico-millon-dolares"
+   }
+  ],
+  "mundo": [
+   {
+    "titular": "Subida generalizada de las pensiones en 2027",
+    "resumen": "Las pensiones aumentan un 3,5% con carácter general, mientras que las mínimas y no contributivas lo hacen entre un 8,8% y un 14,2%.",
+    "tipo": "Noticia",
+    "medio": "elDiario.es",
+    "enlace": "https://www.eldiario.es/economia/quedan-pensiones-partir-1-enero-2027-minimas-maxima-no-contributivas_1_13764105.html"
+   },
+   {
+    "titular": "Aumento récord en el peaje de la AP-9",
+    "resumen": "Viajar entre A Coruña y Vigo por la principal autopista gallega sube un 5,62% hasta alcanzar los 22,60 euros.",
+    "tipo": "Noticia",
+    "medio": "elDiario.es",
+    "enlace": "https://www.eldiario.es/galicia/viajar-coruna-vigo-ap-9-1-20-euros-caro-1-enero_1_13769066.html"
+   },
+   {
+    "titular": "Calendario laboral con nueve festivos comunes",
+    "resumen": "El Estado establece un calendario para 2027 que incluye nueve días festivos compartidos por todas las comunidades y cuatro fines de semana largos.",
+    "tipo": "Noticia",
+    "medio": "elDiario.es",
+    "enlace": "https://www.eldiario.es/economia/calendario-laboral-2027-nueve-festivos-comunidades-cuatro-puentes-espana_1_13764072.html"
+   }
+  ]
+ }
+}

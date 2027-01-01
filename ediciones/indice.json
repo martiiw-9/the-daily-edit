@@ -1,5 +1,10 @@
 [
  {
+  "fecha": "2027-01-01",
+  "numero": 2,
+  "fecha_larga": "viernes 1 de enero de 2027"
+ },
+ {
   "fecha": "2026-12-31",
   "numero": 1,
   "fecha_larga": "jueves 31 de diciembre de 2026"
