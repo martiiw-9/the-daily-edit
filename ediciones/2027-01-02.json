@@ -1,0 +1,145 @@
+{
+ "fecha": "2027-01-02",
+ "numero": 3,
+ "fecha_larga": "sábado 2 de enero de 2027",
+ "secciones": {
+  "moda": [
+   {
+    "titular": "Estilismos para la nieve según Hailey y Kylie",
+    "resumen": "Dos apuestas muy diferentes para conseguir looks combinados ideales en una escapada de esquí.",
+    "tipo": "Noticia",
+    "medio": "Vogue España",
+    "enlace": "https://www.vogue.es/articulos/hailey-bieber-kylie-jenner-color-blanco-2027"
+   },
+   {
+    "titular": "Anna Castillo regresa con la serie 'Su majestad'",
+    "resumen": "La actriz vuelve a protagonizar una divertida y libre ficción tras una primera temporada muy deslenguada.",
+    "tipo": "Noticia",
+    "medio": "Vogue España",
+    "enlace": "https://www.vogue.es/articulos/anna-castillo-entrevista-su-majestad-segunda-temporada"
+   },
+   {
+    "titular": "Isabel Díaz Ayuso estrena conjunto de invitada",
+    "resumen": "La política madrileña luce un look monocolor de marca española ideal para bodas de temporada.",
+    "tipo": "Noticia",
+    "medio": "ELLE España",
+    "enlace": "https://www.elle.com/es/star-style/el-estilo-de/a74829110/isabel-diaz-ayuso-conjunto-invitada-rojo-pantalon-vogana/"
+   }
+  ],
+  "belleza": [
+   {
+    "titular": "Las mejores extensiones de pelo para melenas instantáneas",
+    "resumen": "Consigue longitud inmediata y cero arrepentimientos con estas opciones de extensiones capilares.",
+    "tipo": "Tendencia",
+    "medio": "Allure",
+    "enlace": "https://www.allure.com/story/best-hair-extensions"
+   },
+   {
+    "titular": "Descubre la caja de belleza Allure de enero",
+    "resumen": "Selección de productos aprobados por los editores para estrenar el nuevo año con los mejores cosméticos.",
+    "tipo": "Noticia",
+    "medio": "Allure",
+    "enlace": "https://www.allure.com/story/january-allure-beauty-box-27"
+   },
+   {
+    "titular": "Varitas para dominar el cabello encrespado",
+    "resumen": "Dispositivos pequeños y portátiles para alisar y pulir el pelo rebelde en cualquier momento.",
+    "tipo": "Tendencia",
+    "medio": "Allure",
+    "enlace": "https://www.allure.com/story/best-hair-wax-stick"
+   }
+  ],
+  "cotilleo": [
+   {
+    "titular": "Se desvela la causa del fallecimiento de Ana Gabriela",
+    "resumen": "Se conocen los motivos de la muerte de la mujer del futbolista Julián Quiñones en México.",
+    "tipo": "Noticia",
+    "medio": "¡HOLA!",
+    "enlace": "https://www.hola.com/actualidad/20270102943998/ana-gabriela-mujer-futbolista-julian-quinones-desvelada-causa-muerte/"
+   },
+   {
+    "titular": "Boda de Cristina Gullón y el hermano de Rosauro Varo",
+    "resumen": "La presentadora se casa luciendo un diseño firmado por Vicky Martín Berrocal.",
+    "tipo": "Noticia",
+    "medio": "¡HOLA!",
+    "enlace": "https://www.hola.com/actualidad/20270102943993/cristina-gullon-presentadora-real-madrid-tv-boda-hermano-rosauro-varo/"
+   },
+   {
+    "titular": "Debut histórico de Isabella de Dinamarca con tiara",
+    "resumen": "La joven princesa estrena joyas y un vestido de su madre en el banquete de Año Nuevo.",
+    "tipo": "Noticia",
+    "medio": "¡HOLA!",
+    "enlace": "https://www.hola.com/moda/20270102943994/isabella-dinamarca-debut-tiara-gala-2027-vestido-reina-mary/"
+   }
+  ],
+  "internet": [
+   {
+    "titular": "El filme más oscuro de Robert Eggers",
+    "resumen": "El director presenta su nueva y terrorífica película de horror ambientada en la mitología medieval.",
+    "tipo": "Noticia",
+    "medio": "Dazed",
+    "enlace": "https://www.dazeddigital.com/film-tv/article/71585/1/werwulf-robert-eggers-willem-dafoe-film-new-interview-2027?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=it-s-mercilessly-grim-werwulf-is-robert-eggers-darkest-film-yet"
+   },
+   {
+    "titular": "2027 consolida el momento cultural furry",
+    "resumen": "La subcultura gana protagonismo en diversas plataformas, vídeos y videojuegos actuales.",
+    "tipo": "Tendencia",
+    "medio": "Dazed",
+    "enlace": "https://www.dazeddigital.com/life-culture/article/71521/1/will-2027-be-the-year-of-the-furry-underscores-gta-vi-slushy-noobs?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=2027-will-be-the-year-of-the-furry"
+   },
+   {
+    "titular": "Cinco premisas locas de películas taquilleras",
+    "resumen": "Repaso a argumentos cinematográficos insólitos que han triunfado en la gran pantalla este año.",
+    "tipo": "Noticia",
+    "medio": "Hipertextual",
+    "enlace": "https://hipertextual.com/cine-television/cinco-premisas-locas-de-peliculas-que-fueron-un-exito/"
+   }
+  ],
+  "tech": [
+   {
+    "titular": "Las passkeys contra los avanzados ataques de IA",
+    "resumen": "La inteligencia artificial facilita campañas de phishing complejas, haciendo necesarias mejores soluciones de seguridad.",
+    "tipo": "Noticia",
+    "medio": "Xataka",
+    "enlace": "https://www.xataka.com/seguridad/como-puedes-maximizar-tu-proteccion-ataques-ia-passkeys-como-solucion"
+   },
+   {
+    "titular": "Consulta millones de edificios españoles en 3D",
+    "resumen": "La Sede Electrónica del Catastro permite explorar construcciones tridimensionales y descargar modelos.",
+    "tipo": "Noticia",
+    "medio": "Xataka",
+    "enlace": "https://www.xataka.com/servicios/google-maps-catastro-clasico-puedes-ver-tu-casa-otros-13-millones-edificios-espana-3d"
+   },
+   {
+    "titular": "Anthropic envió datos de chats a una firma antifraude",
+    "resumen": "El laboratorio de inteligencia artificial compartió información de los usuarios con Sift durante años.",
+    "tipo": "Noticia",
+    "medio": "Xataka",
+    "enlace": "https://www.xataka.com/robotica-e-ia/durante-dos-anos-anthropic-envio-titulos-chats-claude-a-empresa-deteccion-fraude"
+   }
+  ],
+  "mundo": [
+   {
+    "titular": "EEUU e Israel bombardean masivamente Irán",
+    "resumen": "Donald Trump ordena una nueva oleada de ataques que recrudece el conflicto en Oriente Medio.",
+    "tipo": "Noticia",
+    "medio": "elDiario.es",
+    "enlace": "https://www.eldiario.es/internacional/eeuu-e-israel-lanzan-nueva-oleada-bombardeos-iran_1_13769733.html"
+   },
+   {
+    "titular": "La ofensiva de Donald Trump en América Latina",
+    "resumen": "El presidente estadounidense presume del control sobre Venezuela mientras aplica medidas de injerencia en Cuba.",
+    "tipo": "Noticia",
+    "medio": "elDiario.es",
+    "enlace": "https://www.eldiario.es/internacional/protectorado-facto-venezuela-ataque-ilegal-cuba-ofensiva-donald-trump-dominar-america-latina_1_13759395.html"
+   },
+   {
+    "titular": "Choque institucional entre Constitucional y Supremo",
+    "resumen": "Las dos altas cortes cierran un año de intensos enfrentamientos judiciales a causa de la amnistía.",
+    "tipo": "Noticia",
+    "medio": "elDiario.es",
+    "enlace": "https://www.eldiario.es/politica/constitucional-vs-supremo-choque-tribunales-juzgan-futuro-espana_1_13766473.html"
+   }
+  ]
+ }
+}
